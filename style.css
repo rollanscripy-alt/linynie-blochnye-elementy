@@ -1,0 +1,32 @@
+  h1, p, div, img {
+            border: 1px solid red;
+        }
+  img {
+  display: block; /* Преобразуем в блочный элемент */
+  border: 1px solid red; 
+  margin-bottom: 10px; 
+  }
+
+.h2 {
+  display: inline; /* Преобразуем в линейный элемент */
+  background-color: yellow; /* Для наглядности */
+  border: 1px solid blue;
+  
+}
+div {           
+  display: inline;
+  border: 1px solid blue;
+  margin: 5px;
+   }
+
+ .container{
+    display: block; 
+    width: 80%; 
+    max-width: 600px; 
+    margin: 20px auto; 
+    padding: 20px; 
+    border: 2px solid #ccc; 
+    background-color: #f9f9f9; 
+    box-shadow: 3px 3px 5px rgba(0,0,0,0.1); 
+
+ }  
